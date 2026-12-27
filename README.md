@@ -1,52 +1,75 @@
-## Child Privacy and Safety Policy
+# Privacy Policy
 
-**Effective Date:** 01/01/2025
-**Last Updated:** 01/01/2025
+**Effective date:** 01/01/2025  
+**Last updated:** 27/12/2026
 
-Vijapur Para Pragati Mandal is committed to protecting the privacy and safety of children. This policy outlines how we collect, use, and safeguard personal information in compliance with applicable child privacy laws, including the **Children’s Online Privacy Protection Act (COPPA)** and Google Play’s **Families Policy Requirements**.
+Vijapur Para Vistar Kadva Patidar Pragati Mandal ("we," "us," or "the organization") operates the Vijapur Para Pragati Mandal mobile app ("App"). This Privacy Policy explains what information the App collects, how it is used, and the choices available to users.
 
-### **1. Information We Collect**
-We collect limited information to provide a safe and engaging experience for children:
-- **Non-Personal Information:** Analytics data, device type, and app usage patterns.
-- **Personal Information:** We do not knowingly collect personal information from children under 13 (or the minimum age in your jurisdiction) without verifiable parental consent.
+## 1. Information we collect
 
-### **2. Use of Information**
-The information collected is used for:
-- Enhancing user experience.
-- Monitoring app performance.
-- Resolving technical issues.
-- Complying with legal and regulatory requirements.
+### Account and profile information
+When a phone number is approved and a profile is created, we may collect:
+- Name and profile photo
+- Phone number and email address, if provided
+- Date of birth, gender, marital status, and blood group
+- Address, locality, city, state, postal code, and country
+- Native place, family or relation information, occupation or business information
+- Education, interests, and profile details entered by the user
 
-We do not use collected information for targeted advertising.
+### Community content
+Users may submit news, circulars, PDFs, images, gallery content, and advertisements. This content may include the user's name or account identifier.
 
-### **3. Third-Party Services**
-Our app integrates third-party services that adhere to strict child privacy standards. 
+### Technical information
+Firebase services may process device identifiers, authentication information, push-notification tokens, app usage, and error or security information needed to operate the App.
 
-We ensure that third-party providers comply with **Google Play’s Families Policy Requirements** and relevant child protection laws.
+## 2. How we use information
 
-### **4. Parental Consent**
-If personal information is ever required, we will obtain verifiable parental consent before collection. Parents can review, delete, or control their child’s information by contacting us at vijapurparavistar@gmail.com
-.
+We use information to:
+- Create and administer approved member accounts
+- Display approved directory and community information
+- Publish approved news, circulars, galleries, and advertisements
+- Send app notifications
+- Review profiles and content
+- Moderate reports and enforce community rules
+- Maintain app security and troubleshoot technical issues
 
-### **5. Advertising**
-Our app:
-- Does not display interest-based advertising.
-- Displays only age-appropriate and family-safe advertisements (if applicable).
+We do not sell personal information. We do not use personal information for interest-based advertising.
 
-### **6. Parental Rights**
-Parents have the right to:
-- Request access to their child’s data.
-- Request data deletion.
-- Opt-out of future data collection.
+## 3. Sharing and storage
 
-For inquiries or requests, please contact us at vijapurparavistar@gmail.com.
+Information is stored using Google Firebase, including Firebase Authentication, Cloud Firestore, and Firebase Storage. Authorized organization administrators can access profile and community-content information for administration and moderation.
 
-### **7. Data Security**
-We implement reasonable security measures to protect information collected through the app. However, no method of transmission over the internet is 100% secure.
+Data may be disclosed if required by law or to protect the safety, rights, or property of users and the organization.
 
-### **8. Changes to This Policy**
-We may update this policy from time to time to reflect changes in laws, regulations, or app functionality. Any changes will be communicated via an update to this policy.
+## 4. User-generated content
 
-### **9. Contact Us**
-If you have questions or concerns about this policy, please contact us:  
+Community content is only intended to be published after the applicable approval process. Users can report inappropriate news or profiles and block profiles. Administrators can approve, reject, or delete content and can restrict or remove accounts.
+
+## 5. Account deletion and data requests
+
+Users can delete their account from the App menu. Account deletion removes the user's Firebase profile and submitted news and attempts to remove associated uploaded news attachments. Some records may remain temporarily in backups or where retention is required for legal, security, or moderation purposes.
+
+To request access, correction, deletion, or other privacy help, contact:
+
+**Email:** vijapurparavistar@gmail.com
+
+## 6. Children and minors
+
+The App is not intended to knowingly collect personal information from children. A parent or guardian should supervise use when a minor is involved. The organization is not intended to collect child data without appropriate consent and administrative oversight.
+
+## 7. Data security
+
+We use reasonable administrative and technical safeguards, including Firebase security controls and administrator approval workflows. No internet system is completely secure, and we cannot guarantee absolute security.
+
+## 8. Retention and deletion
+
+We retain information only as needed to operate the community App, comply with legal obligations, resolve disputes, and prevent abuse. Users can request deletion by using in-app account deletion or emailing the organization.
+
+## 9. Changes
+
+We may update this Privacy Policy. The latest effective date will appear at the top of this page. Continued use after an update means the revised policy has been made available to the user.
+
+## 10. Contact
+
+**Vijapur Para Vistar Kadva Patidar Pragati Mandal**  
 **Email:** vijapurparavistar@gmail.com
